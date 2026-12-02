@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Rapid Roar Rafting</title>
-    <meta name="description" content="Contact Rapid Roar Rafting about trips, make a reservation.">
+    <meta name="description" content="Contact Rapid Roar Rafting for trip information, reservation questions, and river rafting inquiries near Victoria Falls.">
     <meta name="author" content="Andy Kundai Mbodza">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
@@ -22,20 +22,75 @@
             </ul>
         </nav>
     </header>
+
     <main>
-        <h1>Contact Us</h1>
+        <section class="company-info">
+            <h1>Rapid Roar Rafting</h1>
+            <p>123 Zambezi River Road</p>
+            <p>Victoria Falls, Zimbabwe</p>
+            <p>Phone: +263 999-999-999</p>
+            <p>Email: <a href="mailto:info@rapidroarrafting.com">info@rapidroarrafting.com</a></p>
+        </section>
 
-        <h2>Send Us a Message</h2>
+        <div class="contact-grid">
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18242.6801347189!2d25.843843429097177!3d-17.9294468657713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x194fe53f0d97964b%3A0xb5064359416ab317!2sVictoria%20Falls!5e0!3m2!1sen!2szw!4v1795976788729!5m2!1sen!2szw" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Rapid Roar Rafting Location Map">
+                </iframe>
+            </div>
 
-        <p>Rapid Roar Rafting</p>
-        <p>Phone: 999-999-9999</p>
-        <p>Email: <a href="mailto:">sadf</a></p>
-        <div class="map">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18242.6801347189!2d25.843843429097177!3d-17.9294468657713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x194fe53f0d97964b%3A0xb5064359416ab317!2sVictoria%20Falls!5e0!3m2!1sen!2szw!4v1795976788729!5m2!1sen!2szw" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <form class="contact-form">
+                <div class="form-item label-narrow">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Placeholder" required>
+                </div>
 
+                <div class="form-item label-narrow">
+                    <label for="useremail">Email</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-item label-narrow">
+                    <p class="purpose-label">Message Purpose</p>
+                    <div class="radio-group">
+                        <label for="general"><input type="radio" id="general" name="purpose" value="General Inquiry" required> General Inquiry</label>
+                        <label for="reservation"><input type="radio" id="reservation" name="purpose" value="Reservation Question"> Reservation Question</label>
+                        <label for="suggestion"><input type="radio" id="suggestion" name="purpose" value="Website Suggestion"> Website Suggestion</label>
+                    </div>
+                </div>
+
+                <div class="form-item">
+                    <label for="message" class="message-label">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
         </div>
 
+        <section class="employees">
+            <h2>We Are Here to Serve You</h2>
+            <div class="employee-grid">
+                <figure>
+                    <img src="images/employee1.jpg" alt="Tendai Moyo, Lead River Guide">
+                    <figcaption>Charles Moyo - Lead River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee2.jpg" alt="Chipo Ndlovu, Reservations Manager">
+                    <figcaption>David Sithole- Reservations Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee3.jpg" alt="Farai Ncube, Safety Coordinator">
+                    <figcaption>Natasha Ncube - Safety Coordinator</figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
+
     <footer>
         <p>©️ 2026 🚣💦 Rapid Roar Rafting | Andy Kundai Mbodza</p>
         <nav class="socialmedia">
@@ -49,7 +104,6 @@
                 <img src="images/instagram-icon.png" alt="instagram">
             </a>
         </nav>
-
     </footer>
 </body>
 
